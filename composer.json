@@ -27,7 +27,7 @@
     "drupal/ckeditor_media_embed": "^2",
     "vardot/ckeditor_media_resize": "^2.0.1",
     "drupal/edit_media_modal": "^2.1.0",
-    "drupal/anchor_link": "^3",
+    "drupal/anchor_link": "^3.1",
     "drupal/token": "^1",
     "drupal/token_filter": "^2",
     "drupal/entity_embed": "^1",
