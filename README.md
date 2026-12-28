@@ -58,6 +58,10 @@ This recipe provides a complete editor setup including:
 - Syntax highlighting
 - Suitable for site administrators and developers
 
+### Plain Text
+- The fallback format, for text that was saved without a format
+- Not offered to people who can use another format
+
 ## Installation
 
 Add the recipe using composer:

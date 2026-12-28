@@ -33,6 +33,10 @@ install:
   - media
 config:
   import:
+    # The fallback format, for text that was saved without a format. A recipe
+    # installs a module without its configuration entities.
+    filter:
+      - filter.format.plain_text
     linkit:
       - image.style.linkit_result_thumbnail
     ace_editor: '*'
