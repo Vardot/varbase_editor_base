@@ -336,7 +336,7 @@ settings:
         - title
     linkit_extension:
       linkit_enabled: true
-      linkit_profile: linkit_all_nodes
+      linkit_profile: default
     media_edit_media_modal:
       editMediaModal:
         dialogSettings:
