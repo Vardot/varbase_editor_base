@@ -18,8 +18,8 @@ This recipe provides a complete editor setup including:
 
 ### CKEditor 5 Integration
 - **CKEditor 5**: Modern WYSIWYG editor with extensive features
-- **CKEditor 5 Plugin Pack**: Additional plugins for enhanced functionality
-- **CKEditor 5 Premium Features**: Fullscreen editing, WProofreader spell checking
+- **CKEditor 5 Plugin Pack**: Find and replace, full-screen editing
+- **CKEditor 5 Premium Features**: WProofreader spell checking
 - **CKEditor Emoji**: Emoji picker integration
 - **CKEditor BiDi**: Bidirectional text support
 

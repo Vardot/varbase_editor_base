@@ -27,7 +27,7 @@ settings:
       - codeBlock
       - sourceEditing
       - showBlocks
-      - fullScreen
+      - fullscreen
       - '-'
       - heading
       - style
