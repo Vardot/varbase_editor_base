@@ -17,6 +17,7 @@ dependencies:
     - media
     - pathologic
     - token_filter
+    - varbase_components
     - varbase_editor
 name: 'Rich editor'
 format: full_html
@@ -169,3 +170,9 @@ filters:
     weight: -32
     settings:
       replace_empty: false
+  varbase_components_responsive_table:
+    id: varbase_components_responsive_table
+    provider: varbase_components
+    status: true
+    weight: -48
+    settings: {  }

@@ -4,6 +4,7 @@ dependencies:
   module:
     - linkit
     - media
+    - varbase_components
 name: Content
 format: content_format
 weight: 0
@@ -83,3 +84,9 @@ filters:
         medium: medium
         small: small
       allowed_media_types: {  }
+  varbase_components_responsive_table:
+    id: varbase_components_responsive_table
+    provider: varbase_components
+    status: true
+    weight: 5
+    settings: {  }
