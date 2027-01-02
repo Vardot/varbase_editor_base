@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.5] - 2027-01-02
+### Fixed
+- Fix the link box that left out the main pages
+  ([#3629535](https://git.drupalcode.org/project/varbase_editor_base/-/work_items/3629535)).
+- Fix wide tables in a text that were cut on small screens. For new sites. On an existing site, switch on
+  "Scroll wide tables" in the text formats
+  ([#3629536](https://git.drupalcode.org/project/varbase_editor_base/-/work_items/3629536)).
+- Replaced the deprecated full-screen button of the editor. For new sites. On an existing site, put
+  "Fullscreen" in the toolbar of "Rich editor" in place of "Full screen mode", then uninstall "CKEditor 5
+  Full-screen Mode (legacy)"
+  ([#3629538](https://git.drupalcode.org/project/varbase_editor_base/-/work_items/3629538)).
+
+### Changed
+- Require Varbase Components 4.0.10.
+
 ## [1.0.4] - 2026-12-29
 ### Fixed
 - Give new sites the fallback text format of Drupal. Before, a text that was saved without a format was not
@@ -77,7 +92,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Editor Base recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.4...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.5...1.0.x
+[1.0.5]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.4...1.0.5
 [1.0.4]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.3...1.0.4
 [1.0.3]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.2...1.0.3
 [1.0.2]: https://git.drupalcode.org/project/varbase_editor_base/-/compare/1.0.1...1.0.2
